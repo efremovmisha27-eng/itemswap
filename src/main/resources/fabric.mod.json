@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "clickpearl",
+  "version": "${version}",
+  "name": "ClickPearl",
+  "description": "A mod that allows you to use ender pearls with a customizable key binding",
+  "authors": ["Topamiliongames"],
+  "license": "MIT",
+  "icon": "assets/clickpearl/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["topamiliongames.clickpearl.client.ClickpearlClient"] },
+  "depends": { "fabricloader": ">=0.16.9", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
